@@ -1,1 +1,1 @@
-Dobrodošli na Wiki stranicu aplikacije Foosh :)
+Dobrodošli na Wiki stranice aplikacije Foosh :)
