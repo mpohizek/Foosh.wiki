@@ -18,6 +18,8 @@ Unutar aplikacije implementirane su dvije uloge: naručitelj i izvršitelj. Kori
 ## Operacijski sustav
 Aplikacija je razvijena za Android operacijski sustav minimalne verzije 6.0 (Marshmallow). 
 ## Dostupnost
-Aplikacija je dostupna za korištenje nakon instaliranja i prijave. Aplikaciju je moguće instalirati na sve Android mobilne uređaje minimalne verzije operacijskog sustava 6.0.
+Aplikacija je dostupna za korištenje nakon instaliranja i prijave. Aplikaciju je moguće instalirati na sve Android mobilne uređaje minimalne verzije 6.0 (Marshmallow).
 ## Ograničenja
-Aplikacija je programirana za rad isključivo na Android operacijskom sustavu. Aplikacija se ne može koristiti bez pristupa internetu. 
+Aplikacija je programirana za rad isključivo na Android operacijskom sustavu. Aplikacija se ne može koristiti bez pristupa internetu.
+## Prenosivost
+Aplikacija je prenosiva na sve Android uređaje s minimalnom verzijom 6.0 (Marshmallow).
