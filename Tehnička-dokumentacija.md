@@ -6,4 +6,18 @@ Mobilna aplikacija Foosh omogućava povezivanje naručitelja manjih poslova (pol
 
 Ovaj dokument napravljen je prema IEEE Std 830-1998. U nastavku je opisana aplikacija, interakcija korisnika i aplikacije.
 # Opis aplikacije
-Mobilna aplikacija Foosh pomaže naručiteljima u traženju izvršitelja za njihove poslove. Također pomaže osobama koje imaju odgovarajuća znanja i alate (izvršiteljima) da nude svoje usluge i da si traže poslove. Komunikacija između naručitelja i izvršitelja je intuitivna i jasna stoga je proces sklapanja poslova brži. Glavni izbornik omogućuje jednostavnu navigaciju kroz aplikaciju. 
+Mobilna aplikacija Foosh pomaže naručiteljima u traženju izvršitelja za njihove poslove. Također pomaže osobama koje imaju odgovarajuća znanja i alate (izvršiteljima) da nude svoje usluge i da si traže poslove. Komunikacija između naručitelja i izvršitelja je intuitivna i jasna stoga je proces sklapanja poslova brži. Aplikacija je povezana s Facebook-om i Google računom. 
+## Funkcionalnosti aplikacije
+- Upravljanje korisničkim računima
+- Upravljanje oglasima za posao
+- Glavni feed (prikaz, pretraživanje, sortiranje i filtriranje oglasa)
+- Upravljanje procesom prijave na posao, dogovaranja posla i završavanja posla
+- Prikaz notifikacija 
+## Korisnici aplikacije
+Unutar aplikacije implementirane su dvije uloge: naručitelj i izvršitelj. Korisnik istovremeno može imati dvije uloge. 
+## Operacijski sustav
+Aplikacija je razvijena za Android operacijski sustav minimalne verzije 6.0 (Marshmallow). 
+## Dostupnost
+Aplikacija je dostupna za korištenje nakon instaliranja i prijave. Aplikaciju je moguće instalirati na sve Android mobilne uređaje minimalne verzije operacijskog sustava 6.0.
+## Ograničenja
+Aplikacija je programirana za rad isključivo na Android operacijskom sustavu. Aplikacija se ne može koristiti bez pristupa internetu. 
