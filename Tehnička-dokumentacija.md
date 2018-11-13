@@ -23,7 +23,7 @@ Aplikacija je dostupna za korištenje nakon instaliranja i prijave. Aplikaciju j
 Aplikacija je programirana za rad isključivo na Android operacijskom sustavu. Aplikacija se ne može koristiti bez pristupa internetu.
 ## Prenosivost
 Aplikacija je prenosiva na sve Android uređaje s minimalnom verzijom 6.0 (Marshmallow).
-# Opis interakcije korisnika i aplikacije
+# Opis interakcije korisnika i aplikacije, aplikacije i Firebase-a, administratora i Firebase-a
 
 __________________________________________________________________________________________________________________________
 SOFTWARE DESIGN SPECIFICATION
