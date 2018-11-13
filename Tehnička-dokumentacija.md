@@ -9,9 +9,9 @@ Ovaj dokument napravljen je prema IEEE Std 830-1998. U nastavku je opisana aplik
 Mobilna aplikacija Foosh pomaže naručiteljima u traženju izvršitelja za njihove poslove. Također pomaže osobama koje imaju odgovarajuća znanja i alate (izvršiteljima) da nude svoje usluge i da si traže poslove. Komunikacija između naručitelja i izvršitelja je intuitivna i jasna stoga je proces sklapanja poslova brži. Aplikacija je povezana s Facebook-om i Google računom. 
 ## Funkcionalnosti aplikacije
 - Upravljanje korisničkim računima
-- Upravljanje oglasima za posao
+- Upravljanje oglasima
 - Glavni feed (prikaz, pretraživanje, sortiranje i filtriranje oglasa)
-- Upravljanje procesom prijave na posao, dogovaranja posla i završavanja posla
+- Upravljanje procesom prijave na oglas, dogovaranja posla i završavanja posla
 - Prikaz notifikacija 
 ## Korisnici aplikacije
 Unutar aplikacije implementirane su dvije uloge: naručitelj i izvršitelj. Korisnik istovremeno može imati dvije uloge. 
@@ -24,7 +24,7 @@ Aplikacija je programirana za rad isključivo na Android operacijskom sustavu. A
 ## Prenosivost
 Aplikacija je prenosiva na sve Android uređaje s minimalnom verzijom 6.0 (Marshmallow).
 # Opis interakcije korisnika i aplikacije, aplikacije i Firebase-a, administratora i Firebase-a
-<a href="https://imgur.com/yMBMvkJ"><img src="https://i.imgur.com/yMBMvkJ.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/6NIHdqa"><img src="https://i.imgur.com/6NIHdqa.png" title="source: imgur.com" /></a>
 Slika 1: Dijagram slučaja korištenja skraćene detaljnosti
 ## Interakcija korisnika i aplikacije
 U ovom poglavlju detaljnije su prikazani slučajevi korištenja iz sustava Foosh prikazani na slici 1. Na detaljnijim dijagramima nema prikaza interakcije aplikacije i Firebase-a i administratora i Firebase-a jer se to podrazumijeva budući da je prikazano na slici 1.
