@@ -25,6 +25,7 @@ Aplikacija je programirana za rad isključivo na Android operacijskom sustavu. A
 Aplikacija je prenosiva na sve Android uređaje s minimalnom verzijom 6.0 (Marshmallow).
 # Opis interakcije korisnika i aplikacije
 
-
+__________________________________________________________________________________________________________________________
 SOFTWARE DESIGN SPECIFICATION
 # Uvod
+# Rad s podacima
