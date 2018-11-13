@@ -30,6 +30,9 @@ Slika 1: Dijagram slučaja korištenja skraćene detaljnosti
 U ovom poglavlju detaljnije su prikazani slučajevi korištenja iz sustava Foosh prikazani na slici 1. Na detaljnijim dijagramima nema prikaza interakcije aplikacije i Firebase-a i administratora i Firebase-a jer se to podrazumijeva budući da je prikazano na slici 1.
 <a href="https://imgur.com/YkcVGDd"><img src="https://i.imgur.com/YkcVGDd.png" title="source: imgur.com" /></a>
 Slika 2: Detaljni dijagram slučaja korištenja za upravljanje korisničkim računima
+
+<a href="https://imgur.com/aQ8UCiG"><img src="https://i.imgur.com/aQ8UCiG.png" title="source: imgur.com" /></a>
+Slika 3: Detaljni dijagram slučaja korištenja za upravljanje oglasima
 __________________________________________________________________________________________________________________________
 SOFTWARE DESIGN SPECIFICATION
 # Uvod
