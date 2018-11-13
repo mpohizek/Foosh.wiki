@@ -26,7 +26,10 @@ Aplikacija je prenosiva na sve Android uređaje s minimalnom verzijom 6.0 (Marsh
 # Opis interakcije korisnika i aplikacije, aplikacije i Firebase-a, administratora i Firebase-a
 <a href="https://imgur.com/yMBMvkJ"><img src="https://i.imgur.com/yMBMvkJ.png" title="source: imgur.com" /></a>
 Slika 1: Dijagram slučaja korištenja skraćene detaljnosti
-
+## Interakcija korisnika i aplikacije
+U ovom poglavlju detaljnije su prikazani slučajevi korištenja iz sustava Foosh prikazani na slici 1. Na detaljnijim dijagramima nema prikaza interakcije aplikacije i Firebase-a i administratora i Firebase-a jer se to podrazumijeva budući da je prikazano na slici 1.
+<a href="https://imgur.com/YkcVGDd"><img src="https://i.imgur.com/YkcVGDd.png" title="source: imgur.com" /></a>
+Slika 2: Detaljni dijagram slučaja korištenja za upravljanje korisničkim računima
 __________________________________________________________________________________________________________________________
 SOFTWARE DESIGN SPECIFICATION
 # Uvod
