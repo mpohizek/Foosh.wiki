@@ -34,7 +34,7 @@ Slika 2: Detaljni dijagram slučaja korištenja za upravljanje korisničkim rač
 <a href="https://imgur.com/aQ8UCiG"><img src="https://i.imgur.com/aQ8UCiG.png" title="source: imgur.com" /></a>
 Slika 3: Detaljni dijagram slučaja korištenja za upravljanje oglasima
 
-<a href="https://imgur.com/8xdxQGg"><img src="https://i.imgur.com/8xdxQGg.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/ywLD2yG"><img src="https://i.imgur.com/ywLD2yG.png" title="source: imgur.com" /></a>
 Slika 4: Detaljni dijagram slučaja korištenja za prikaz glavnog feed-a
 __________________________________________________________________________________________________________________________
 SOFTWARE DESIGN SPECIFICATION
