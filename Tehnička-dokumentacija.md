@@ -36,6 +36,9 @@ Slika 3: Detaljni dijagram slučaja korištenja za upravljanje oglasima
 
 <a href="https://imgur.com/ywLD2yG"><img src="https://i.imgur.com/ywLD2yG.png" title="source: imgur.com" /></a>
 Slika 4: Detaljni dijagram slučaja korištenja za prikaz glavnog feed-a
+
+<a href="https://imgur.com/et3DaEe"><img src="https://i.imgur.com/et3DaEe.png" title="source: imgur.com" /></a>
+Slika 5: Detaljni dijagram slučaja korištenja za obavljanje poslova sa stajališta izvršitelja
 __________________________________________________________________________________________________________________________
 SOFTWARE DESIGN SPECIFICATION
 # Uvod
