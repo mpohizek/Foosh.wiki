@@ -24,6 +24,8 @@ Aplikacija je programirana za rad isključivo na Android operacijskom sustavu. A
 ## Prenosivost
 Aplikacija je prenosiva na sve Android uređaje s minimalnom verzijom 6.0 (Marshmallow).
 # Opis interakcije korisnika i aplikacije, aplikacije i Firebase-a, administratora i Firebase-a
+<a href="https://imgur.com/yMBMvkJ"><img src="https://i.imgur.com/yMBMvkJ.png" title="source: imgur.com" /></a>
+Slika 1: Dijagram slučaja korištenja skraćene detaljnosti
 
 __________________________________________________________________________________________________________________________
 SOFTWARE DESIGN SPECIFICATION
