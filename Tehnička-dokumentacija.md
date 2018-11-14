@@ -1,3 +1,16 @@
+PRVA FAZA:
+
+**Trello**
+- [Project Management Board](https://trello.com/b/7DcF76J1/project-management-board)
+- [Sprint 1 Board](https://trello.com/b/6VTe2MSg/sprint-1)
+- [Sprint 2 Board](https://trello.com/b/xxJBwTe1/sprint-2)
+
+**Prototip**
+- [MarvelApp](https://marvelapp.com/51cj4f6)
+
+**GitHub**
+- [GitHub/Foosh](https://github.com/mpohizek/Foosh)
+__________________________________________________________________________________________________________________________
 SOFTWARE REQUIREMENTS SPECIFICATION
 # Uvod
 Svrha specifikacije korisničkih zahtjeva je opisati riječima i Use Case dijagramom koji su zahtjevi korisnika prema sustavu. SRS ne objašnjava u potpunosti kako aplikacija radi te kako bi ju trebalo koristiti. Ova specifikacija korisničkih zahtjeva namijenjena je razvojnom timu kako bi znali koje sve funkcionalnosti treba implementirati.
