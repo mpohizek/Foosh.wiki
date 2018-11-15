@@ -58,4 +58,8 @@ Slika 6: Detaljni dijagram slučaja korištenja za obavljanje poslova sa stajali
 __________________________________________________________________________________________________________________________
 SOFTWARE DESIGN SPECIFICATION
 # Uvod
+Svrha SDS-a je opisati riječima i dijagramima (dijagram objekata) kako je sustav dizajniran. SDS sadrži poglavlje o radu s podacima. Ova specifikacija softverskog dizajna namijenjena je razvojnom timu kako bi znali na koji način treba implementirati funkcionalnosti.
 # Rad s podacima
+Rad s podacima je prikazan pomoću UML dijagrama objekata (slika 7). 
+<a href="https://imgur.com/WwuOvOo"><img src="https://i.imgur.com/WwuOvOo.png" title="source: imgur.com" /></a>
+Slika 7: Shema dokumenata Firebase Realtime baze podataka 
