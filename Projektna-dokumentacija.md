@@ -1,4 +1,5 @@
 # Opis metodike razvoja mobilne aplikacije Foosh
+
 # Vremenski plan sprintova
 # Opis projekta 
 ## Product Backlog
