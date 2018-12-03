@@ -5,6 +5,7 @@ Aplikacija Foosh se razvija po Scrum metodici razvoja programskih proizvoda. Čl
 Mobilna aplikacija Foosh omogućavat će povezivanje naručitelja manjih poslova (poljoprivredni radovi, odlazak u trgovinu...) s izvršiteljem. 
 - [Prototip](https://marvelapp.com/51cj4f6/screen/50176948)
 ## Product Backlog
+
 ## Vremenski plan sprintova
 ## Podjela Product Backloga po sprintovima
 # Sprint 1
