@@ -22,19 +22,25 @@ Mobilna aplikacija Foosh omogućavat će povezivanje naručitelja manjih poslova
 14.01.2019. - 27.01.2019. --> Sprint 5 --> funkcionalnost 5.
 # Sprint 1
 ## Vremenski kapacitet
-<a href="https://imgur.com/PY676xA"><img src="https://i.imgur.com/PY676xA.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/sXJvT55"><img src="https://i.imgur.com/sXJvT55.png" title="source: imgur.com" /></a>
 ## Lista zadataka
 
 ## Burndown chart
 # Sprint 2
 ## Vremenski kapacitet
+<a href="https://imgur.com/Va0ZeYm"><img src="https://i.imgur.com/Va0ZeYm.png" title="source: imgur.com" /></a>
 ## Lista zadataka
 ## Burndown chart
 # Sprint 3
 ## Vremenski kapacitet
+<a href="https://imgur.com/9PfIGoE"><img src="https://i.imgur.com/9PfIGoE.png" title="source: imgur.com" /></a>
 ## Lista zadataka
 ## Burndown chart
 # Sprint 4
+## Vremenski kapacitet
+## Lista zadataka
+## Burndown chart
+# Sprint 5
 ## Vremenski kapacitet
 ## Lista zadataka
 ## Burndown chart
