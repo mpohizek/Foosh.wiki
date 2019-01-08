@@ -4,6 +4,8 @@ PRVA FAZA:
 - [Project Management Board](https://trello.com/b/7DcF76J1/project-management-board)
 - [Sprint 1 Board](https://trello.com/b/6VTe2MSg/sprint-1)
 - [Sprint 2 Board](https://trello.com/b/xxJBwTe1/sprint-2)
+- [Sprint 3 Board](https://trello.com/b/H709EOXt/sprint-3)
+- [Sprint 4 Board](https://trello.com/b/6AcQo19T/sprint-4)
 
 **Prototip**
 - [MarvelApp](https://marvelapp.com/51cj4f6)
@@ -62,4 +64,13 @@ Svrha SDS-a je opisati riječima i dijagramima (dijagram objekata) kako je susta
 # Rad s podacima
 Rad s podacima je prikazan pomoću UML dijagrama objekata (slika 7). 
 <a href="https://imgur.com/e38dZtc"><img src="https://i.imgur.com/e38dZtc.png" title="source: imgur.com" /></a>
-Slika 7: Shema dokumenata Firebase Realtime baze podataka 
+Slika 7: Shema dokumenata Firebase Realtime baze podataka
+# Fizički razmještaj komponenata u prostoru
+Aplikacija Foosh koristi mobilnu platformu Firebase i koristi četiri funkcije koje nudi Firebase, a to su:
+- Authentication (koristi se za upravljanje korisničkim računima - registracija, prijava, zaboravljena lozinka)
+- Database (koristi se za spremanje korisničkih podataka)
+- Storage (koristi se za spremanje slika)
+- Cloud Functions (omogućuje automatsko pokretanje backend koda)
+<a href="https://imgur.com/dTJRPff"><img src="https://i.imgur.com/dTJRPff.png" title="source: imgur.com" /></a>
+
+Slika 8: UML dijagram razmještaja
