@@ -48,5 +48,6 @@ Mobilna aplikacija Foosh omogućavat će povezivanje naručitelja manjih poslova
 ## Burndown chart
 # Sprint 5
 ## Vremenski kapacitet
+<a href="https://imgur.com/u5PIO7S"><img src="https://i.imgur.com/u5PIO7S.png" title="source: imgur.com" /></a>
 ## Lista zadataka
 ## Burndown chart
