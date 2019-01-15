@@ -1,5 +1,3 @@
-PRVA FAZA:
-
 **Trello**
 - [Project Management Board](https://trello.com/b/7DcF76J1/project-management-board)
 - [Sprint 1 Board](https://trello.com/b/6VTe2MSg/sprint-1)
