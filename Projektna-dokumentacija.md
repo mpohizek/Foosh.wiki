@@ -45,9 +45,12 @@ Mobilna aplikacija Foosh omogućavat će povezivanje naručitelja manjih poslova
 ## Vremenski kapacitet
 <a href="https://imgur.com/E1ZU00M"><img src="https://i.imgur.com/E1ZU00M.png" title="source: imgur.com" /></a>
 ## Lista zadataka
+<a href="https://imgur.com/onBsvGF"><img src="https://i.imgur.com/onBsvGF.png" title="source: imgur.com" /></a>
 ## Burndown chart
+<a href="https://imgur.com/At8ZxeZ"><img src="https://i.imgur.com/At8ZxeZ.png" title="source: imgur.com" /></a>
 # Sprint 5
 ## Vremenski kapacitet
 <a href="https://imgur.com/u5PIO7S"><img src="https://i.imgur.com/u5PIO7S.png" title="source: imgur.com" /></a>
 ## Lista zadataka
 ## Burndown chart
+# Osvrt na provođenje Scrum metodike razvoja
