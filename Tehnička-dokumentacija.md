@@ -56,6 +56,14 @@ Slika 5: Detaljni dijagram slučaja korištenja za obavljanje poslova sa stajali
 
 <a href="https://imgur.com/cedNsOi"><img src="https://i.imgur.com/cedNsOi.png" title="source: imgur.com" /></a>
 Slika 6: Detaljni dijagram slučaja korištenja za obavljanje poslova sa stajališta naručitelja
+
+# Nefunkcionalni zahtjevi
+- za implementaciju je korišten IDE Android Studio i programski jezik Java
+- aplikacija mora raditi na Android uređajima s minimalnom verzijom 6.0 (Marshmallow)
+- koristi se mobilna platforma Firebase
+- aplikacija se razvija prema Scrum metodici razvoja programskih proizvoda uz pomoć alata Trello
+- poštivanje standarda IEEE Std 830-1998
+- u dokumentaciji se koriste UML dijagrami
 __________________________________________________________________________________________________________________________
 SOFTWARE DESIGN SPECIFICATION
 # Uvod
