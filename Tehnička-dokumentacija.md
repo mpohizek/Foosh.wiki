@@ -70,7 +70,7 @@ SOFTWARE DESIGN SPECIFICATION
 Svrha SDS-a je opisati riječima i dijagramima (dijagram objekata) kako je sustav dizajniran. SDS sadrži poglavlje o radu s podacima. Ova specifikacija softverskog dizajna namijenjena je razvojnom timu kako bi znali na koji način treba implementirati funkcionalnosti.
 # Rad s podacima
 Rad s podacima je prikazan pomoću UML dijagrama objekata (slika 7). 
-<a href="https://imgur.com/e38dZtc"><img src="https://i.imgur.com/e38dZtc.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/ooikcwt"><img src="https://i.imgur.com/ooikcwt.png" title="source: imgur.com" /></a>
 Slika 7: Shema dokumenata Firebase Realtime baze podataka
 # Fizički razmještaj komponenata u prostoru
 Aplikacija Foosh koristi mobilnu platformu Firebase i koristi četiri funkcije koje nudi Firebase, a to su:
