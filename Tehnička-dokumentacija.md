@@ -79,5 +79,7 @@ Aplikacija Foosh koristi mobilnu platformu Firebase i koristi četiri funkcije k
 - Storage (koristi se za spremanje slika)
 - Cloud Functions (pisanje funkcija unutar Firebase Backend projekta koje se automatski pokreću na određene događaje)
 <a href="https://imgur.com/dTJRPff"><img src="https://i.imgur.com/dTJRPff.png" title="source: imgur.com" /></a>
-
 Slika 8: UML dijagram razmještaja
+
+# API dokumentacija
+Za potrebe aplikacije izrađena su 2 API endpoint-a koja su opisana u [Postman Documenter Link](https://documenter.getpostman.com/view/4524705/RzteUYYf#996739d6-6164-4517-b9ad-617e5b82c4cc)
