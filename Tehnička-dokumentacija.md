@@ -1,16 +1,3 @@
-**Trello**
-- [Project Management Board](https://trello.com/b/7DcF76J1/project-management-board)
-- [Sprint 1 Board](https://trello.com/b/6VTe2MSg/sprint-1)
-- [Sprint 2 Board](https://trello.com/b/xxJBwTe1/sprint-2)
-- [Sprint 3 Board](https://trello.com/b/H709EOXt/sprint-3)
-- [Sprint 4 Board](https://trello.com/b/6AcQo19T/sprint-4)
-- [Sprint 5 Board](https://trello.com/b/TOlLUDxX/sprint-5)
-
-**Prototip**
-- [MarvelApp](https://marvelapp.com/51cj4f6)
-
-**GitHub**
-- [GitHub/Foosh](https://github.com/mpohizek/Foosh)
 __________________________________________________________________________________________________________________________
 SOFTWARE REQUIREMENTS SPECIFICATION
 # Uvod
