@@ -1,5 +1,3 @@
-__________________________________________________________________________________________________________________________
-SOFTWARE REQUIREMENTS SPECIFICATION
 # Uvod
 Svrha specifikacije korisničkih zahtjeva je opisati riječima i Use Case dijagramom koji su zahtjevi korisnika prema sustavu. SRS ne objašnjava u potpunosti kako aplikacija radi te kako bi ju trebalo koristiti. Ova specifikacija korisničkih zahtjeva namijenjena je razvojnom timu kako bi znali koje sve funkcionalnosti treba implementirati.
 
@@ -51,22 +49,3 @@ Slika 6: Detaljni dijagram slučaja korištenja za obavljanje poslova sa stajali
 - aplikacija se razvija prema Scrum metodici razvoja programskih proizvoda uz pomoć alata Trello
 - poštivanje standarda IEEE Std 830-1998
 - u dokumentaciji se koriste UML dijagrami
-__________________________________________________________________________________________________________________________
-SOFTWARE DESIGN SPECIFICATION
-# Uvod
-Svrha SDS-a je opisati riječima i dijagramima (dijagram objekata) kako je sustav dizajniran. SDS sadrži poglavlje o radu s podacima. Ova specifikacija softverskog dizajna namijenjena je razvojnom timu kako bi znali na koji način treba implementirati funkcionalnosti.
-# Rad s podacima
-Rad s podacima je prikazan pomoću UML dijagrama objekata (slika 7). 
-<a href="https://imgur.com/ooikcwt"><img src="https://i.imgur.com/ooikcwt.png" title="source: imgur.com" /></a>
-Slika 7: Shema dokumenata Firebase Realtime baze podataka
-# Fizički razmještaj komponenata u prostoru
-Aplikacija Foosh koristi mobilnu platformu Firebase i koristi četiri funkcije koje nudi Firebase, a to su:
-- Authentication (koristi se za upravljanje korisničkim računima - registracija, prijava, zaboravljena lozinka)
-- Database (koristi se za spremanje korisničkih podataka)
-- Storage (koristi se za spremanje slika)
-- Cloud Functions (pisanje funkcija unutar Firebase Backend projekta koje se automatski pokreću na određene događaje)
-<a href="https://imgur.com/dTJRPff"><img src="https://i.imgur.com/dTJRPff.png" title="source: imgur.com" /></a>
-Slika 8: UML dijagram razmještaja
-
-# API dokumentacija
-Za potrebe aplikacije izrađena su 2 API endpoint-a koja su opisana u [Postman Documenter Link](https://documenter.getpostman.com/view/4524705/RzteUYYf#996739d6-6164-4517-b9ad-617e5b82c4cc)
