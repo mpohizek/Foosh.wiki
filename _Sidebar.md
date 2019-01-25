@@ -4,5 +4,6 @@
 # Tehnička dokumentacija
 - [SRS](https://github.com/mpohizek/Foosh/wiki/Software-Requirements-Specification)
 - [SDS](https://github.com/mpohizek/Foosh/wiki/Software-Design-Specification)
+- [SonarQube analiza kôda](https://github.com/mpohizek/Foosh/wiki/SonarQube-analiza-k%C3%B4da)
 # Prototip
 - [MarvelApp](https://marvelapp.com/51cj4f6)
