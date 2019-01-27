@@ -23,20 +23,20 @@ Aplikacija je programirana za rad isključivo na Android operacijskom sustavu. A
 ## Prenosivost
 Aplikacija je prenosiva na sve Android uređaje s minimalnom verzijom 6.0 (Marshmallow).
 # Opis interakcije korisnika i aplikacije, aplikacije i Firebase-a, administratora i Firebase-a
-<a href="https://imgur.com/6NIHdqa"><img src="https://i.imgur.com/6NIHdqa.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/L2naMCt"><img src="https://i.imgur.com/L2naMCt.png" title="source: imgur.com" /></a>
 Slika 1: Dijagram slučaja korištenja skraćene detaljnosti
 ## Interakcija korisnika i aplikacije
 U ovom poglavlju detaljnije su prikazani slučajevi korištenja iz sustava Foosh prikazani na slici 1. Na detaljnijim dijagramima nema prikaza interakcije aplikacije i Firebase-a i administratora i Firebase-a jer se to podrazumijeva budući da je prikazano na slici 1.
-<a href="https://imgur.com/YkcVGDd"><img src="https://i.imgur.com/YkcVGDd.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/sHlqYX3"><img src="https://i.imgur.com/sHlqYX3.png" title="source: imgur.com" /></a>
 Slika 2: Detaljni dijagram slučaja korištenja za upravljanje korisničkim računima
 
-<a href="https://imgur.com/aQ8UCiG"><img src="https://i.imgur.com/aQ8UCiG.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/2RVTWPN"><img src="https://i.imgur.com/2RVTWPN.png" title="source: imgur.com" /></a>
 Slika 3: Detaljni dijagram slučaja korištenja za upravljanje oglasima
 
-<a href="https://imgur.com/ywLD2yG"><img src="https://i.imgur.com/ywLD2yG.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/A3ahiov"><img src="https://i.imgur.com/A3ahiov.png" title="source: imgur.com" /></a>
 Slika 4: Detaljni dijagram slučaja korištenja za prikaz glavnog feed-a
 
-<a href="https://imgur.com/4cVNAfY"><img src="https://i.imgur.com/4cVNAfY.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/TOqLZZV"><img src="https://i.imgur.com/TOqLZZV.png" title="source: imgur.com" /></a>
 Slika 5: Detaljni dijagram slučaja korištenja za obavljanje poslova sa stajališta izvršitelja
 
 <a href="https://imgur.com/cedNsOi"><img src="https://i.imgur.com/cedNsOi.png" title="source: imgur.com" /></a>
