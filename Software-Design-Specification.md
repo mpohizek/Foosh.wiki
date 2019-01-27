@@ -5,12 +5,13 @@ Rad s podacima je prikazan pomoću UML dijagrama objekata (slika 7).
 <a href="https://imgur.com/ooikcwt"><img src="https://i.imgur.com/ooikcwt.png" title="source: imgur.com" /></a>
 Slika 7: Shema dokumenata Firebase Realtime baze podataka
 # Fizički razmještaj komponenata u prostoru
-Aplikacija Foosh koristi mobilnu platformu Firebase i koristi četiri funkcije koje nudi Firebase, a to su:
+Aplikacija Foosh koristi mobilnu platformu Firebase i koristi pet funkcija koje nudi Firebase, a to su:
 - Authentication (koristi se za upravljanje korisničkim računima - registracija, prijava, zaboravljena lozinka)
 - Database (koristi se za spremanje korisničkih podataka)
 - Storage (koristi se za spremanje slika)
 - Cloud Functions (pisanje funkcija unutar Firebase Backend projekta koje se automatski pokreću na određene događaje)
-<a href="https://imgur.com/dTJRPff"><img src="https://i.imgur.com/dTJRPff.png" title="source: imgur.com" /></a>
+- Cloud Messaging (koristi se za slanje push notifikacija)
+<a href="https://imgur.com/splHfB3"><img src="https://i.imgur.com/splHfB3.png" title="source: imgur.com" /></a>
 Slika 8: UML dijagram razmještaja
 
 # API dokumentacija
