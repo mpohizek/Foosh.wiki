@@ -5,22 +5,29 @@ Mobilna aplikacija Foosh omogućava povezivanje naručitelja manjih poslova (pol
 
 Ovaj dokument napravljen je prema IEEE Std 830-1998. U nastavku je opisana aplikacija, interakcija korisnika i aplikacije.
 # Opis aplikacije
-Mobilna aplikacija Foosh pomaže naručiteljima u traženju izvršitelja za njihove poslove. Također pomaže osobama koje imaju odgovarajuća znanja i alate (izvršiteljima) da nude svoje usluge i da si traže poslove. Komunikacija između naručitelja i izvršitelja je intuitivna i jasna stoga je proces sklapanja poslova brži. Aplikacija je povezana s Facebook-om i Google računom. 
+Mobilna aplikacija Foosh pomaže naručiteljima u traženju izvršitelja za njihove poslove. Također pomaže osobama koje imaju odgovarajuća znanja i alate (izvršiteljima) da nude svoje usluge i da si traže poslove. Komunikacija između naručitelja i izvršitelja je intuitivna i jasna stoga je proces sklapanja poslova brži. Aplikacija je povezana s Google računom. 
 ## Funkcionalnosti aplikacije
 - Upravljanje korisničkim računima
 - Upravljanje oglasima
 - Glavni feed (prikaz, pretraživanje, sortiranje i filtriranje oglasa)
 - Upravljanje procesom prijave na oglas, dogovaranja posla i završavanja posla
-- Prikaz notifikacija 
-## Korisnici aplikacije
+- Prikaz notifikacija
+### Nefunkcionalni zahtjevi
+- za implementaciju je korišten IDE Android Studio i programski jezik Java
+- aplikacija mora raditi na Android uređajima s minimalnom verzijom 6.0 (Marshmallow)
+- koristi se mobilna platforma Firebase
+- aplikacija se razvija prema Scrum metodici razvoja programskih proizvoda uz pomoć alata Trello
+- poštivanje standarda IEEE Std 830-1998
+- u dokumentaciji se koriste UML dijagrami
+### Korisnici aplikacije
 Unutar aplikacije implementirane su dvije uloge: naručitelj i izvršitelj. Korisnik istovremeno može imati dvije uloge. 
-## Operacijski sustav
+### Operacijski sustav
 Aplikacija je razvijena za Android operacijski sustav minimalne verzije 6.0 (Marshmallow). 
-## Dostupnost
+### Dostupnost
 Aplikacija je dostupna za korištenje nakon instaliranja i prijave. Aplikaciju je moguće instalirati na sve Android mobilne uređaje minimalne verzije 6.0 (Marshmallow).
-## Ograničenja
+### Ograničenja
 Aplikacija je programirana za rad isključivo na Android operacijskom sustavu. Aplikacija se ne može koristiti bez pristupa internetu.
-## Prenosivost
+### Prenosivost
 Aplikacija je prenosiva na sve Android uređaje s minimalnom verzijom 6.0 (Marshmallow).
 # Opis interakcije korisnika i aplikacije, aplikacije i Firebase-a, administratora i Firebase-a
 <a href="https://imgur.com/qxJM4UO"><img src="https://i.imgur.com/qxJM4UO.png" title="source: imgur.com" /></a>
@@ -41,11 +48,3 @@ Slika 5: Detaljni dijagram slučaja korištenja za obavljanje poslova sa stajali
 
 <a href="https://imgur.com/yPO7Mfb"><img src="https://i.imgur.com/yPO7Mfb.png" title="source: imgur.com" /></a>
 Slika 6: Detaljni dijagram slučaja korištenja za obavljanje poslova sa stajališta naručitelja
-
-# Nefunkcionalni zahtjevi
-- za implementaciju je korišten IDE Android Studio i programski jezik Java
-- aplikacija mora raditi na Android uređajima s minimalnom verzijom 6.0 (Marshmallow)
-- koristi se mobilna platforma Firebase
-- aplikacija se razvija prema Scrum metodici razvoja programskih proizvoda uz pomoć alata Trello
-- poštivanje standarda IEEE Std 830-1998
-- u dokumentaciji se koriste UML dijagrami
