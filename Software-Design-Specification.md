@@ -14,5 +14,13 @@ Aplikacija Foosh koristi mobilnu platformu Firebase i koristi pet funkcija koje 
 <a href="https://imgur.com/splHfB3"><img src="https://i.imgur.com/splHfB3.png" title="source: imgur.com" /></a>
 Slika 8: UML dijagram razmještaja
 
+# Arhitektura "debelog" klijenta
+Sljedeća slika prikazuje arhitekturu aplikacije. S jedne strane su debeli klijenti, a s druge strane Firebase mobilna platforma. 
+
+<a href="https://imgur.com/2vjMkSg"><img src="https://i.imgur.com/2vjMkSg.png" title="source: imgur.com" /></a>
+
+Slika 9: 2-tier klijent / server arhitektura
+
 # API dokumentacija
 Za potrebe aplikacije izrađena su 2 API endpoint-a koja su opisana u [Postman Documenter Link](https://documenter.getpostman.com/view/4524705/RzteUYYf#996739d6-6164-4517-b9ad-617e5b82c4cc)
+
