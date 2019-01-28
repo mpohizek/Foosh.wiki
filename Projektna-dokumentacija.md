@@ -53,4 +53,3 @@ Mobilna aplikacija Foosh omogućavat će povezivanje naručitelja manjih poslova
 <a href="https://imgur.com/u5PIO7S"><img src="https://i.imgur.com/u5PIO7S.png" title="source: imgur.com" /></a>
 ## Lista zadataka
 ## Burndown chart
-# Osvrt na provođenje Scrum metodike razvoja
