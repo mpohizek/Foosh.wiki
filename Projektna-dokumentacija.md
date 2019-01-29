@@ -52,4 +52,6 @@ Mobilna aplikacija Foosh omogućavat će povezivanje naručitelja manjih poslova
 ## Vremenski kapacitet
 <a href="https://imgur.com/u5PIO7S"><img src="https://i.imgur.com/u5PIO7S.png" title="source: imgur.com" /></a>
 ## Lista zadataka
+<a href="https://imgur.com/bFr6iaS"><img src="https://i.imgur.com/bFr6iaS.png" title="source: imgur.com" /></a>
 ## Burndown chart
+<a href="https://imgur.com/22GRLZG"><img src="https://i.imgur.com/22GRLZG.png" title="source: imgur.com" /></a>
