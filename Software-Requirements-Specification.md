@@ -41,7 +41,8 @@ Korisnik ima dvije mogućnosti registracije: registracija mailom i registracija 
 Slika 2: Detaljni dijagram slučaja korištenja za upravljanje korisničkim računima
 
 Upravljanje oglasima podrazumijeva sljedeće mogućnosti za korisnika: kreiranje oglasa, prikaz oglasa koje je kreirao i za koje se prijavio, detaljni pregled oglasa. Oglas se prikazuje u detaljnom prikazu klikom na oglas u glavnom feedu ili klikom na oglas u popisu kreiranih / prijavljenih oglasa. 
-<a href="https://imgur.com/66EZFCO"><img src="https://i.imgur.com/66EZFCO.png" title="source: imgur.com" /></a>
+
+
 Slika 3: Detaljni dijagram slučaja korištenja za upravljanje oglasima
 
 <a href="https://imgur.com/j8o1yrB"><img src="https://i.imgur.com/j8o1yrB.png" title="source: imgur.com" /></a>
@@ -49,8 +50,8 @@ Slika 4: Detaljni dijagram slučaja korištenja za prikaz glavnog feed-a
 
 Obavljanje oglasa je prikazano sljedećim dvjema slikama. Kod obavljanja poslova jednom korisniku je potrebno dodijeliti ulogu naručitelja, a drugome ulogu izvršitelja. Naručitelj kreira oglas. Izvršitelj vidi oglas u glavnom feed-u te klikne da je zainteresiran. Naručitelj može vidjeti tko se sve prijavio na oglas. Naručitelj izvršitelju šalje zahtjev za dogovaranjem posla. Izvršitelj se u međuvremenu može odjaviti s oglasa pa ga naručitelj više ne vidi na popisu prijavljenih. Ako izvršitelj prihvati naručiteljev zahtjev, naručitelju i izvršitelju se otvara opcija završavanja posla. Naručitelj klikom na gumb _Završi posao_ generira QR kod. Izvršitelju se klikom na gumb _Završi posao_ uključuje kamera kojom može skenirati QR kod.
 
-<a href="https://imgur.com/WhJ0ObP"><img src="https://i.imgur.com/WhJ0ObP.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/i7vk7Vu"><img src="https://i.imgur.com/i7vk7Vu.png" title="source: imgur.com" /></a>
 Slika 5: Detaljni dijagram slučaja korištenja za obavljanje poslova sa stajališta izvršitelja
 
-<a href="https://imgur.com/4vS8P7Q"><img src="https://i.imgur.com/4vS8P7Q.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/X58poNU"><img src="https://i.imgur.com/X58poNU.png" title="source: imgur.com" /></a>
 Slika 6: Detaljni dijagram slučaja korištenja za obavljanje poslova sa stajališta naručitelja
