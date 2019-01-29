@@ -49,8 +49,8 @@ Slika 4: Detaljni dijagram slučaja korištenja za prikaz glavnog feed-a
 
 Obavljanje oglasa je prikazano sljedećim dvjema slikama. Kod obavljanja poslova jednom korisniku je potrebno dodijeliti ulogu naručitelja, a drugome ulogu izvršitelja. Naručitelj kreira oglas. Izvršitelj vidi oglas u glavnom feed-u te klikne da je zainteresiran. Naručitelj može vidjeti tko se sve prijavio na oglas. Naručitelj izvršitelju šalje zahtjev za dogovaranjem posla. Izvršitelj se u međuvremenu može odjaviti s oglasa pa ga naručitelj više ne vidi na popisu prijavljenih. Ako izvršitelj prihvati naručiteljev zahtjev, naručitelju i izvršitelju se otvara opcija završavanja posla. Naručitelj klikom na gumb _Završi posao_ generira QR kod. Izvršitelju se klikom na gumb _Završi posao_ uključuje kamera kojom može skenirati QR kod.
 
-<a href="https://imgur.com/p77rKMf"><img src="https://i.imgur.com/p77rKMf.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/WhJ0ObP"><img src="https://i.imgur.com/WhJ0ObP.png" title="source: imgur.com" /></a>
 Slika 5: Detaljni dijagram slučaja korištenja za obavljanje poslova sa stajališta izvršitelja
 
-<a href="https://imgur.com/yPO7Mfb"><img src="https://i.imgur.com/yPO7Mfb.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/4vS8P7Q"><img src="https://i.imgur.com/4vS8P7Q.png" title="source: imgur.com" /></a>
 Slika 6: Detaljni dijagram slučaja korištenja za obavljanje poslova sa stajališta naručitelja
