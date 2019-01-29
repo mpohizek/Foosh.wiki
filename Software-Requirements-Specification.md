@@ -42,7 +42,7 @@ Slika 2: Detaljni dijagram slučaja korištenja za upravljanje korisničkim rač
 
 Upravljanje oglasima podrazumijeva sljedeće mogućnosti za korisnika: kreiranje oglasa, prikaz oglasa koje je kreirao i za koje se prijavio, detaljni pregled oglasa. Oglas se prikazuje u detaljnom prikazu klikom na oglas u glavnom feedu ili klikom na oglas u popisu kreiranih / prijavljenih oglasa. 
 
-
+<a href="https://imgur.com/66EZFCO"><img src="https://i.imgur.com/66EZFCO.png" title="source: imgur.com" /></a>
 Slika 3: Detaljni dijagram slučaja korištenja za upravljanje oglasima
 
 <a href="https://imgur.com/j8o1yrB"><img src="https://i.imgur.com/j8o1yrB.png" title="source: imgur.com" /></a>
