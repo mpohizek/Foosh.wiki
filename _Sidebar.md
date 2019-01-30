@@ -7,5 +7,7 @@
 - [SDS](https://github.com/mpohizek/Foosh/wiki/Software-Design-Specification)
 - [SonarQube analiza kôda](https://github.com/mpohizek/Foosh/wiki/SonarQube-analiza-k%C3%B4da)
 - [Dokumentacija izvornog koda](https://github.com/mpohizek/Foosh/wiki/Dokumentacija-izvornog-koda)
+# Korisnička dokumentacija
+- [Upute za korisnike](https://github.com/mpohizek/Foosh/wiki/Korisni%C4%8Dka-dokumentacija)
 # Prototip
 - [MarvelApp](https://marvelapp.com/51cj4f6)
