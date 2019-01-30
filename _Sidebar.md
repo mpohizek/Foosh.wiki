@@ -2,6 +2,7 @@
 - [Prvođenje Scrum metodike](https://github.com/mpohizek/Foosh/wiki/Projektna-dokumentacija)
 - [Project Management Trello Board](https://trello.com/b/7DcF76J1/project-management-board)
 # Tehnička dokumentacija
+- [Autentikacija](https://github.com/mpohizek/Foosh/wiki/Autentikacija)
 - [SRS](https://github.com/mpohizek/Foosh/wiki/Software-Requirements-Specification)
 - [SDS](https://github.com/mpohizek/Foosh/wiki/Software-Design-Specification)
 - [SonarQube analiza kôda](https://github.com/mpohizek/Foosh/wiki/SonarQube-analiza-k%C3%B4da)
