@@ -5,7 +5,7 @@ Nakon što korisnik instalira i pokrene aplikaciju prikazuje mu se sljedeći ekr
 
 Slika 1: Prijava
 
-Klikom na gumb _Prijava_ može odabrati način prijave (e-mail ili Google).
+Klikom na gumb _Prijava_ korisnik može odabrati način prijave (e-mail ili Google).
 
 <a href="https://imgur.com/ukfU0pE"><img src="https://i.imgur.com/ukfU0pE.jpg" title="source: imgur.com" /></a>
 
@@ -82,3 +82,7 @@ Nakon što je QR kod uspješno skeniran obje strane dobivaju poruku da je posao 
 <a href="https://imgur.com/nL7w2HX"><img src="https://i.imgur.com/nL7w2HX.jpg" title="source: imgur.com" /></a>
 
 Slika 13: Završen posao
+
+# Pretraživanje, filtriranje i sortiranje oglasa
+Korisnik u glavnom feed-u može pretraživati (slika 14), sortirati i filtrirati (slika 15) oglase. 
+
