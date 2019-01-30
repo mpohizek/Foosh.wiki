@@ -1,5 +1,5 @@
 # Uvod
-Svrha SDS-a je opisati riječima i dijagramima kako je sustav dizajniran. SDS sadrži poglavlja o radu s podacima, strukturi i organizaciji klasa, fizičkom razmještaju komponenata u prostoru, arhitekturi i API dokumentaciju. Ova specifikacija softverskog dizajna namijenjena je razvojnom timu kako bi znali na koji način treba implementirati funkcionalnosti.
+Svrha SDS-a je opisati riječima i dijagramima kako je sustav dizajniran. SDS sadrži poglavlja o radu s podacima, strukturi i organizaciji klasa, fizičkom razmještaju komponenata u prostoru i arhitekturi. Ova specifikacija softverskog dizajna namijenjena je razvojnom timu kako bi znali na koji način treba implementirati funkcionalnosti.
 # Rad s podacima
 Rad s podacima je prikazan pomoću UML dijagrama objekata (slika 1). 
 <a href="https://imgur.com/1IHfG0X"><img src="https://i.imgur.com/1IHfG0X.png" title="source: imgur.com" /></a>
@@ -33,7 +33,3 @@ Sljedeća slika prikazuje arhitekturu aplikacije. S jedne strane su debeli klije
 <a href="https://imgur.com/2vjMkSg"><img src="https://i.imgur.com/2vjMkSg.png" title="source: imgur.com" /></a>
 
 Slika 5: 2-tier klijent / server arhitektura
-
-# API dokumentacija
-Za potrebe aplikacije izrađena su 2 API endpoint-a koja su opisana u [Postman Documenter Link](https://documenter.getpostman.com/view/4524705/RzteUYYf#996739d6-6164-4517-b9ad-617e5b82c4cc)
-
