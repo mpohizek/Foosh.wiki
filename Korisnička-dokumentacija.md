@@ -86,3 +86,16 @@ Slika 13: Završen posao
 # Pretraživanje, filtriranje i sortiranje oglasa
 Korisnik u glavnom feed-u može pretraživati (slika 14), sortirati i filtrirati (slika 15) oglase. 
 
+<a href="https://imgur.com/JnNcDSW"><img src="https://i.imgur.com/JnNcDSW.jpg" title="source: imgur.com" /></a>
+
+Slika 14: Pretraživanje oglasa
+
+<a href="https://imgur.com/c0TSGYW"><img src="https://i.imgur.com/c0TSGYW.jpg" title="source: imgur.com" /></a>
+
+Slika 15: Sortiranje i filtriranje oglasa
+
+# Dodavanje oglasa
+
+<a href="https://imgur.com/ywUrFCP"><img src="https://i.imgur.com/ywUrFCP.jpg" title="source: imgur.com" /></a>
+
+Slika 16: Aktivnost za dodavanje novog oglasa
