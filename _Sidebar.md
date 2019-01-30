@@ -5,7 +5,7 @@
 - [Autentikacija](https://github.com/mpohizek/Foosh/wiki/Autentikacija)
 - [SRS](https://github.com/mpohizek/Foosh/wiki/Software-Requirements-Specification)
 - [SDS](https://github.com/mpohizek/Foosh/wiki/Software-Design-Specification)
-- [Monetizacija](https://github.com/mpohizek/Foosh/wiki/Monetizacija)
+- [Monetizacija](https://github.com/mpohizek/Foosh/wiki/Monetizacija-%F0%9F%92%B0)
 - [SonarQube analiza kôda](https://github.com/mpohizek/Foosh/wiki/SonarQube-analiza-k%C3%B4da)
 - [Dokumentacija izvornog koda](https://github.com/mpohizek/Foosh/wiki/Dokumentacija-izvornog-koda)
 # Korisnička dokumentacija
