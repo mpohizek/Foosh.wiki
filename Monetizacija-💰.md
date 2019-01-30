@@ -1,0 +1,1 @@
+Odabrani poslovni model monetizacije: besplatna aplikacija s oglasima
