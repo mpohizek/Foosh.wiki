@@ -1,1 +1,1 @@
-🔜
+[JavaDoc dokumentacija](https://foosh-app.herokuapp.com/)
