@@ -36,5 +36,12 @@ Slika 5: 2-tier klijent / server arhitektura
 
 # Interakcija objekata tijekom vremena
 
-Sljedeća slika prikazuje dijagram slijeda za funkcionalnost generiranja i skeniranja QR koda.
+Sljedeća slika prikazuje dijagram slijeda za funkcionalnost skeniranja QR koda.
 
+<a href="https://imgur.com/7fIYgQH"><img src="https://i.imgur.com/7fIYgQH.png" title="source: imgur.com" /></a>
+Slika 6: Dijagram slijeda
+
+Sljedeća slika prikazuje dijagram slijeda za funkcionalnost generiranja QR koda.
+
+<a href="https://imgur.com/fbru50i"><img src="https://i.imgur.com/fbru50i.png" title="source: imgur.com" /></a>
+Slika 7: Dijagram slijeda
