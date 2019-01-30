@@ -99,3 +99,12 @@ Slika 15: Sortiranje i filtriranje oglasa
 <a href="https://imgur.com/ywUrFCP"><img src="https://i.imgur.com/ywUrFCP.jpg" title="source: imgur.com" /></a>
 
 Slika 16: Aktivnost za dodavanje novog oglasa
+
+# Provjera internetske veze
+
+Za normalno funkcionirianje aplikacije potrebno je imati internetsku vezu. U slučaju da tijekom rada aplikacije nestane internetske prikaže se ekran kao na sljedećoj slici.
+
+<a href="https://imgur.com/VTO7meo"><img src="https://i.imgur.com/VTO7meo.jpg" title="source: imgur.com" /></a>
+
+Slika 17: Obavijest o nepovezanosti na internet
+
