@@ -14,6 +14,8 @@
 📌[SonarQube analiza kôda](https://github.com/mpohizek/Foosh/wiki/SonarQube-analiza-k%C3%B4da)
 
 📌[Dokumentacija izvornog koda](https://github.com/mpohizek/Foosh/wiki/Dokumentacija-izvornog-koda)
+
+📌[Firebase funkcije](https://github.com/mpohizek/Foosh/wiki/Firebase-funkcije)
 # Korisnička dokumentacija
 📌[Upute za korisnike](https://github.com/mpohizek/Foosh/wiki/Korisni%C4%8Dka-dokumentacija)
 # Prototip
