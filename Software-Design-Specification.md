@@ -4,6 +4,13 @@ Svrha SDS-a je opisati riječima i dijagramima (dijagram objekata) kako je susta
 Rad s podacima je prikazan pomoću UML dijagrama objekata (slika 7). 
 <a href="https://imgur.com/1IHfG0X"><img src="https://i.imgur.com/1IHfG0X.png" title="source: imgur.com" /></a>
 Slika 7: Shema dokumenata Firebase Realtime baze podataka
+
+# Struktura klasa
+
+<a href="https://imgur.com/lOXXhPe"><img src="https://i.imgur.com/lOXXhPe.png" title="source: imgur.com" /></a>
+Slika 8: Dijagram klasa
+
+
 # Fizički razmještaj komponenata u prostoru
 Aplikacija Foosh koristi mobilnu platformu Firebase i koristi pet funkcija koje nudi Firebase, a to su:
 - Authentication (koristi se za upravljanje korisničkim računima - registracija, prijava, zaboravljena lozinka)
