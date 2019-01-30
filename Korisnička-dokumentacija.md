@@ -79,6 +79,6 @@ Slika 12: Skeniranje QR koda.
 
 Nakon što je QR kod uspješno skeniran obje strane dobivaju poruku da je posao završen.
 
-<a href="https://imgur.com/9hg4bbo"><img src="https://i.imgur.com/9hg4bbo.jpg" title="source: imgur.com" /></a>
+<a href="https://imgur.com/nL7w2HX"><img src="https://i.imgur.com/nL7w2HX.jpg" title="source: imgur.com" /></a>
 
 Slika 13: Završen posao
