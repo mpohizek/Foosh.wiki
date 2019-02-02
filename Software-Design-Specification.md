@@ -59,8 +59,14 @@ Sljedeća slika prikazuje dijagram slijeda za funkcionalnost generiranja QR koda
 
 Slika 9: Dijagram slijeda - generiranje QR koda
 
-Dijagrami slijeda za skeniranje QR koda i unos PINa su isti. Razlikuju se samo u nazivu modula. Na sljedećoj slici je primjer dijagrama slijeda za skeniranje QR koda.
+Sljedeća slika prikazuje dijagram slijeda za skeniranje QR koda. 
 
 <a href="https://imgur.com/ezr5imt"><img src="https://i.imgur.com/ezr5imt.png" title="source: imgur.com" /></a>
 
 Slika 10: Dijagram slijeda - QR skener
+
+Sljedeća slika prikazuje dijagram slijeda za unos PINa. 
+
+<a href="https://imgur.com/V2oiBJL"><img src="https://i.imgur.com/V2oiBJL.png" title="source: imgur.com" /></a>
+
+Slika 10: Dijagram slijeda - unos PINa
