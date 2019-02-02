@@ -63,10 +63,10 @@ Sljedeća slika prikazuje dijagram slijeda za funkcionalnost skeniranja QR koda.
 
 <a href="https://imgur.com/7fIYgQH"><img src="https://i.imgur.com/7fIYgQH.png" title="source: imgur.com" /></a>
 
-Slika 6: Dijagram slijeda - QR scanner
+Slika 10: Dijagram slijeda - QR scanner
 
 Sljedeća slika prikazuje dijagram slijeda za funkcionalnost generiranja QR koda.
 
 <a href="https://imgur.com/5rRxVif"><img src="https://i.imgur.com/5rRxVif.png" title="source: imgur.com" /></a>
 
-Slika 7: Dijagram slijeda - QR generator
+Slika 11: Dijagram slijeda - QR generator
