@@ -69,4 +69,4 @@ Sljedeća slika prikazuje dijagram slijeda za unos PINa.
 
 <a href="https://imgur.com/V2oiBJL"><img src="https://i.imgur.com/V2oiBJL.png" title="source: imgur.com" /></a>
 
-Slika 10: Dijagram slijeda - unos PINa
+Slika 11: Dijagram slijeda - unos PINa
