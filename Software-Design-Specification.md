@@ -13,13 +13,13 @@ Slika 2: Shema dokumenata Firebase Realtime baze podataka
 # Struktura klasa
 Sljedeća slika prikazuje dijagram klasa generiran pomoću plugina simpleUMLCE.
 
-<a href="https://imgur.com/5RWKimO"><img src="https://i.imgur.com/5RWKimO.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/1uDEIZw"><img src="https://i.imgur.com/1uDEIZw.png" title="source: imgur.com" /></a>
 Slika 3: Dijagram klasa
 
 # Organizacija klasa
 Sljedeća slika prikazuje dijagram paketa. Dijagram paketa služi grupiranju klasa. 
 
-<a href="https://imgur.com/wbEqgPp"><img src="https://i.imgur.com/wbEqgPp.png" title="source: imgur.com" /></a>
+<a href="https://imgur.com/n5AOMyM"><img src="https://i.imgur.com/n5AOMyM.png" title="source: imgur.com" /></a>
 Slika 4: Dijagram paketa.
 
 # Fizički razmještaj komponenata u prostoru
